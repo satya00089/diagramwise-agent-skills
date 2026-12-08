@@ -1,11 +1,11 @@
 ---
 name: diagramwise
-description: Use Diagramwise MCP to create or review system architectures and SQL or NoSQL data models, or preview and apply supported edits to owned diagrams.
+description: Use Diagramwise MCP to create or review system architectures and SQL or NoSQL data models, preview supported edits, or build and connect a Diagramwise plugin package.
 ---
 
 # Diagramwise
 
-Use the connected Diagramwise MCP tools for Diagramwise operations. If the tools are unavailable, explain how to connect them using [client setup](references/client-setup.md); do not invent a successful result, substitute a manually drawn diagram, or use another account or endpoint without the user's direction.
+Use the connected Diagramwise MCP tools for diagram operations. When the user asks to create, install, or connect a Diagramwise plugin, or when the tools are unavailable, read [plugin setup](references/plugin-setup.md) and help scaffold the package or complete the host-specific connection. Do not stop at saying tools are unavailable. Never claim a connection or a diagram succeeded unless verified, substitute a manually drawn diagram, or use another account or endpoint without the user's direction.
 
 ## Choose the right workflow
 
