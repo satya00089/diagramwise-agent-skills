@@ -10,7 +10,9 @@
         "shortDescription": "Design systems and data",
         "longDescription": "Use Diagramwise to find architecture components, create public system architecture and data model diagrams, and preview supported edits to diagrams you own. Creation and editing require a Diagramwise account and connection.",
         "category": "Developer Tools",
-        "capabilities": ["Interactive"],
+        "capabilities": [
+          "Interactive"
+        ],
         "brandColor": "#E91E63",
         "websiteURL": "https://diagramwise.com/",
         "supportURL": "https://diagramwise.com/support.html",
@@ -77,7 +79,10 @@
           ]
         }
       },
-      "publication": { "release_notes": "Initial package for Diagramwise architecture and data-model workflows." }
+      "publication": {
+        "release_notes": "Initial package for Diagramwise architecture and data-model workflows."
+      },
+      "onboardingSkill": "./skills/diagramwise/SKILL.md"
     }
   }
 }
