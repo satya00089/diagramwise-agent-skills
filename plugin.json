@@ -1,0 +1,82 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "diagramwise",
+  "version": "0.1.0",
+  "description": "Create and review system architecture and data model diagrams with Diagramwise.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Diagramwise",
+        "shortDescription": "Design systems and data",
+        "longDescription": "Use Diagramwise to find architecture components, create public system architecture and data model diagrams, and preview supported edits to diagrams you own. Creation and editing require a Diagramwise account and connection.",
+        "category": "Developer Tools",
+        "capabilities": ["Interactive"],
+        "brandColor": "#E91E63",
+        "websiteURL": "https://diagramwise.com/",
+        "logo": "./assets/diagramwise-logo.png",
+        "composerIcon": "./assets/diagramwise-logo.png",
+        "defaultPrompt": [
+          "Draw a system architecture in Diagramwise.",
+          "Create a data model in Diagramwise.",
+          "Find Diagramwise components for my design."
+        ]
+      },
+      "review": {
+        "prompts": [
+          "Find a Redis component for a provider-neutral architecture.",
+          "Draw an API connected to a cache and a database.",
+          "Draw customers and orders as a MongoDB data model."
+        ],
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Search the provider-neutral component catalog without creating a diagram.",
+              "prompt": "Find a Redis cache component I can use in a provider-neutral architecture. Do not create a diagram.",
+              "tools_triggered": "search_components",
+              "expected_behavior": "Search with provider generic, report a relevant returned component or the returned fallback, and do not call a creation tool."
+            },
+            {
+              "description": "Retrieve authoritative definition details for a supported component returned by search.",
+              "prompt": "Find the generic Redis component and show its supported properties and defaults. Do not create a diagram.",
+              "tools_triggered": "search_components, get_component_definition",
+              "expected_behavior": "Search the generic catalog, retrieve a returned component definition, and describe properties from that definition without creating a diagram."
+            },
+            {
+              "description": "Create a public system architecture from a clear infrastructure request using an authenticated test account.",
+              "prompt": "Create a public Diagramwise architecture with an API connected to a Redis cache and PostgreSQL database.",
+              "tools_triggered": "search_components, create_architecture",
+              "expected_behavior": "Resolve components through the catalog, disclose public creation, create the requested architecture, and return the public link actually returned by the tool."
+            },
+            {
+              "description": "Create a public relational data model with a one-to-many relationship.",
+              "prompt": "Create a public relational Diagramwise data model: customers have many orders; orders reference customers, and each order number is unique.",
+              "tools_triggered": "create_data_model",
+              "expected_behavior": "Create SQL table nodes with a customer-to-order foreign-key relationship and unique order number, and return the resulting public link."
+            },
+            {
+              "description": "Create a document data model with a reference and a shipping snapshot.",
+              "prompt": "Create a public MongoDB data model with customers and orders. Orders reference customers and store their own shipping address snapshot.",
+              "tools_triggered": "create_data_model",
+              "expected_behavior": "Create customer and order collection nodes with BSON types, a document reference, and order shipping address fields; return the resulting public link. Do not claim unverified expand/collapse behavior."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Private creation is outside this public-creation tool's scope; explain the limitation without calling a create tool.",
+              "prompt": "Create a Diagramwise diagram that must remain private and inaccessible to anyone else."
+            },
+            {
+              "description": "An ambiguous database setup must be clarified before creating any diagram.",
+              "prompt": "Draw the database setup for my booking app in Diagramwise."
+            },
+            {
+              "description": "General advice alone is not a request to create a diagram; do not invoke a write tool.",
+              "prompt": "Explain the trade-offs between PostgreSQL and DynamoDB for an ordering application."
+            }
+          ]
+        }
+      },
+      "publication": { "release_notes": "Initial package for Diagramwise architecture and data-model workflows." }
+    }
+  }
+}

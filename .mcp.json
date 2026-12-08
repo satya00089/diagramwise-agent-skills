@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "diagramwise": {
+      "type": "streamable-http",
+      "url": "https://mcp.diagramwise.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://mcp.diagramwise.com/oauth/authorize",
+            "tokenUrl": "https://mcp.diagramwise.com/oauth/token",
+            "registrationUrl": "https://mcp.diagramwise.com/oauth/register",
+            "client": { "mode": "dcr" },
+            "baseScopes": ["mcp:read", "mcp:write"]
+          }
+        }
+      }
+    }
+  }
+}

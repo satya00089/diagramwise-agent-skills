@@ -1,0 +1,17 @@
+{
+  "name": "diagramwise",
+  "version": "0.1.0",
+  "description": "Create and review system architecture and data model diagrams with Diagramwise.",
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Diagramwise",
+    "shortDescription": "Design systems and data",
+    "longDescription": "Use Diagramwise to find components, create public architecture and data model diagrams, and preview supported edits to diagrams you own.",
+    "category": "Developer Tools",
+    "capabilities": ["Interactive"],
+    "logo": "./assets/diagramwise-logo.png",
+    "composerIcon": "./assets/diagramwise-logo.png",
+    "defaultPrompt": ["Draw a system architecture in Diagramwise.", "Create a data model in Diagramwise.", "Find Diagramwise components for my design."]
+  }
+}
