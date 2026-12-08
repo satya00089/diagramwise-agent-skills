@@ -32,4 +32,4 @@ The root `plugin.json`, `mcp.json`, `skills/`, and `assets/` form the portable A
 
 Creation through the MCP server publishes a public diagram. Do not put confidential data in a diagram that must remain private. Editing an owned SQL or NoSQL model uses a preview and explicit confirmation, and does not republish an existing public snapshot. MCP availability depends on the host and session: check actual tool availability before assuming the plugin is connected.
 
-The plugin package is under preparation. See [release preparation](RELEASE.md) for outstanding review and verification items.
+The local plugin package scaffold is available. The public plugin listing is still in preparation; see [release preparation](RELEASE.md) for remaining review and verification items.
