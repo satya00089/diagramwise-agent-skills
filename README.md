@@ -4,7 +4,7 @@ Use Diagramwise MCP with coding agents to discover architecture components, crea
 
 ## Install the skill
 
-After this repository is published, install it with:
+Install the skill with:
 
 ```sh
 npx skills add satya00089/diagramwise-agent-skills --skill diagramwise

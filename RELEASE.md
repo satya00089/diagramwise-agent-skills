@@ -1,6 +1,6 @@
 # Release preparation
 
-Status: **not submission-ready**. This source has not been published as a public repository or submitted to a plugin directory.
+Status: **not submission-ready**. The source is public at `https://github.com/satya00089/diagramwise-agent-skills`; the plugin has not been submitted to a directory.
 
 ## Verified foundation
 
@@ -10,13 +10,12 @@ Status: **not submission-ready**. This source has not been published as a public
 
 ## Remaining release gates
 
-1. Verify the public repository name is available, create it under the intended account, publish only this reviewed source, and test the exact public `npx skills add` command. Never publish the private MCP server repository by accident.
-2. Confirm the verified publisher identity, supported countries, and commerce declaration from the owner or portal. The product's public About page says it is free with usage limits, but this does not establish plugin-specific commerce or country targeting.
-3. Verify the website, support, privacy and terms URLs are public and cover the actual authenticated diagram creation/editing and data handling. The existing local MCP privacy and terms pages describe catalog-only behavior and cannot be assumed to cover this plugin. Obtain accurate policy details and owner review before publishing or listing revised policy text.
-4. Prepare a dedicated reviewer account with sample data and verified access. The reviewer must not need the owner's inbox, MFA, private network, or a production user's account. Put credentials and login instructions only in the secure review portal, never in this source, ZIP, chat, or public listing.
-5. Create and host a genuine reviewer-accessible demo video: show the candidate plugin and DCR connection, a read-only search, a public data-model creation and resulting link, and one boundary such as a private-only request. Use sample data and hide credentials. Play it back and verify the actual hosted URL. Computer control or screenshots alone are not a recording.
-6. Run the five positive and three negative cases in `plugin.json` against the candidate package and record actual pass/fail/blocked evidence. Create any public test diagrams only with the user's authorization. Also exercise preview, explicit confirmation, apply, and stale-preview recovery on a disposable owned diagram.
-7. Validate the final archive and add only confirmed listing and review metadata. Mark an archive incomplete while required metadata, working recording, or reviewer access is missing. Uploading, submitting, and publishing are separate actions and are not authorized by package preparation alone.
+1. Confirm the verified publisher identity, supported countries, and commerce declaration from the owner or portal. The product's public About page says it is free with usage limits, but this does not establish plugin-specific commerce or country targeting.
+2. Verify the website, support, privacy and terms URLs are public and cover the actual authenticated diagram creation/editing and data handling. The existing local MCP privacy and terms pages describe catalog-only behavior and cannot be assumed to cover this plugin. Obtain accurate policy details and owner review before publishing or listing revised policy text.
+3. Prepare a dedicated reviewer account with sample data and verified access. The reviewer must not need the owner's inbox, MFA, private network, or a production user's account. Put credentials and login instructions only in the secure review portal, never in this source, ZIP, chat, or public listing.
+4. Create and host a genuine reviewer-accessible demo video: show the candidate plugin and DCR connection, a read-only search, a public data-model creation and resulting link, and one boundary such as a private-only request. Use sample data and hide credentials. Play it back and verify the actual hosted URL. Computer control or screenshots alone are not a recording.
+5. Run the five positive and three negative cases in `plugin.json` against the candidate package and record actual pass/fail/blocked evidence. Create any public test diagrams only with the user's authorization. Also exercise preview, explicit confirmation, apply, and stale-preview recovery on a disposable owned diagram.
+6. Validate the final archive and add only confirmed listing and review metadata. Mark an archive incomplete while required metadata, working recording, or reviewer access is missing. Uploading, submitting, and publishing are separate actions and are not authorized by package preparation alone.
 
 ## Client verification log
 
@@ -26,7 +25,7 @@ Status: **not submission-ready**. This source has not been published as a public
 | Codex CLI | Not run | Local CLI help confirms `mcp add` and DCR login flags; end-to-end login and tool use remain unverified. |
 | Claude Code | Blocked | CLI is not installed in this environment; no sign-in or tool call was attempted. |
 | Local skill installation | Passed | `skills` 1.10.1 discovered and copied the skill and reference into isolated Codex and Claude Code project locations. |
-| Public skill installation | Blocked | Automatic approval review rejected creation and public push of the requested repository; no public repository or remote install was verified. |
+| Public skill installation | Passed | `npx skills add satya00089/diagramwise-agent-skills --skill diagramwise` with explicit Codex and Claude Code selection installed into isolated project folders from the public GitHub repository. |
 | Candidate plugin package | Partial | Skill metadata, JSON, DCR settings, review case fields, logo dimensions, and ZIP inventory passed local checks; fresh host installation remains unverified. |
 
 ## Demo walkthrough
