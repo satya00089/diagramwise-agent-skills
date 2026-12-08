@@ -13,6 +13,7 @@
         "capabilities": ["Interactive"],
         "brandColor": "#E91E63",
         "websiteURL": "https://diagramwise.com/",
+        "supportURL": "https://diagramwise.com/support.html",
         "logo": "./assets/diagramwise-logo.png",
         "composerIcon": "./assets/diagramwise-logo.png",
         "defaultPrompt": [

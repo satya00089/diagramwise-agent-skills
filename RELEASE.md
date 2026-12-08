@@ -6,7 +6,7 @@ Status: **not submission-ready**. This source has not been published as a public
 
 - The existing ChatGPT DCR connection completed OAuth and created a public MongoDB customers/orders diagram. The public diagram showed the collections, BSON types, relationship, dotted shipping address fields, and left-to-right layout. This tested the existing connection, not installation of this package.
 - The MCP implementation declares boolean `readOnlyHint`, `openWorldHint`, and `destructiveHint` on its tools. Recheck the deployed version and verify each value reflects its actual behavior during review.
-- The Diagramwise site identifies Next Zen as the studio behind the product. This does not establish which individual or business identity is verified for the plugin portal.
+- The Diagramwise site identifies Next Zen as the studio behind the product. This does not establish which individual or business identity is verified for the plugin portal. The public website and MCP support page were inspected; the existing privacy and terms pages describe catalog-only behavior and need review for authenticated writes.
 
 ## Remaining release gates
 
@@ -26,8 +26,8 @@ Status: **not submission-ready**. This source has not been published as a public
 | Codex CLI | Not run | Local CLI help confirms `mcp add` and DCR login flags; end-to-end login and tool use remain unverified. |
 | Claude Code | Blocked | CLI is not installed in this environment; no sign-in or tool call was attempted. |
 | Local skill installation | Passed | `skills` 1.10.1 discovered and copied the skill and reference into isolated Codex and Claude Code project locations. |
-| Public skill installation | Blocked | Public repository and authenticated GitHub publishing are not yet verified. |
-| Candidate plugin package | Not run | Package validation and fresh host installation remain to be completed. |
+| Public skill installation | Blocked | Automatic approval review rejected creation and public push of the requested repository; no public repository or remote install was verified. |
+| Candidate plugin package | Partial | Skill metadata, JSON, DCR settings, review case fields, logo dimensions, and ZIP inventory passed local checks; fresh host installation remains unverified. |
 
 ## Demo walkthrough
 
